@@ -22,3 +22,11 @@ desktop.ini
 # Batch scripts (contain env vars inline)
 1_DEPLOY_BACKEND.bat
 2_BUILD_APP.bat
+
+# Python and Java leftovers
+__pycache__/
+hs_err_pid*.log
+replay_pid*.log
+
+# Written by start_tunnel.js
+WEBHOOK_URL.txt

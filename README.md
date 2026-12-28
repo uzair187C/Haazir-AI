@@ -25,6 +25,8 @@
 - [Limitations](#limitations)
 - [Demo](#demo)
 
+More detail: [architecture](docs/architecture.md), [setup](docs/setup.md), [code walkthrough](docs/walkthrough.md), [WhatsApp](docs/whatsapp.md).
+
 ---
 
 ## 🎯 Overview
